@@ -1,0 +1,21 @@
+# Your Resume / Experience
+
+**Name**: Divyansh Agarwal
+**Role**: Full Stack Engineer & AI Researcher
+**Skills**: Python, SQL, Linux (Ubuntu), C++, AWS, Docker, PyTorch, Hugging Face, LlamaIndex, RAG, LangGraph, React, Next.js, FastAPI, Vector DBs, OpenCV, CUDA
+**Experience**: 
+* **Full Stack Engineer at AdsGency AI**: Architected an AI-assisted natural language querying system that generated SQL via DuckDB across multiple data sources. Integrated diverse data into knowledge bases for geographic and temporal insights and developed ranking systems to optimize audio/video ad generation.
+* **AI Researcher at NYU Neuroinformatics Lab**: Achieved a 92% F1 score detecting neural events using LSTM and U-Net models with noise suppression. Processed large-scale data using HPC, Slurm, and GPU optimization, and deployed an interactive React app for result validation.
+* **Data Analyst at Adeptmind**: Scaled landing page generation from 10K to 80K pages through automation and SEO-focused LLM content generation, driving a 20% increase in monthly traffic. Built Streamlit dashboards for real-time monitoring and analytics reporting for 19 clients.
+* **Computer Vision Intern at Enord**: Developed lightweight Depth Estimation models using stereo cameras and PyTorch/CUDA (C++), specifically optimized for real-time deployment on resource-constrained embedded drone systems.
+* **Head of Autonomous Department at Student Team OJAS**: Led the autonomous department to Formula Student Hungary qualification. Managed perception, planning (RRT), and control (MATLAB) workflows while improving YOLO-based object detection to 92% accuracy.
+
+**Projects**:
+* **Concurrent Multi-User RAG System**: Developed a secure, local-first Retrieval-Augmented Generation system featuring a FastAPI backend, Celery workers for asynchronous tasks, and WebSockets for real-time updates.
+* **Social Media Automation**: Built a serverless AWS pipeline (Lambda, Lex, SQS, S3) to automate image posting using AWS Rekognition for analysis and AI-generated captions.
+* **In-Context Learning for Pokemon Showdown**: Built an experimental system to evaluate meta-learning behavior in LLMs through competitive gameplay under varying contextual setups.
+* **AI-Enhanced Teleprompter (Connie)**: Created a web application and extension for media creators to track live audience metrics and receive real-time audio (TTS) feedback on speech tone and pitch.
+
+**Education**: Master of Science in Computer Science, New York University (GPA: 3.76/4); B.Tech in CS & Business Systems, VIT University.
+**Looking for**: Full Stack Engineer, AI/ML Engineer, or Autonomous Systems roles. Open to San Francisco, New York, or Remote.
+

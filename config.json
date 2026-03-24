@@ -1,0 +1,14 @@
+{
+  "queries": [
+    "Software Engineer",
+    "Backend Developer",
+    "Fullstack Engineer"
+  ],
+  "locations": [
+    "Remote",
+    "United States",
+    "Europe"
+  ],
+  "limit_per_search": 10,
+  "hours_old": 48
+}
